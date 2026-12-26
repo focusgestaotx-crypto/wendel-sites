@@ -156,6 +156,65 @@ footer .logo{font-size:20px;color:var(--ink);display:block;margin-bottom:6px}
 .rv.in{opacity:1;transform:none}
 .hero .rv{transition-duration:1.1s}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero .bgimg,.zap{animation:none}}
+/* fotos ilustrativas */
+.iltag{position:absolute;left:12px;bottom:12px;z-index:2;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.02em;backdrop-filter:blur(6px);pointer-events:none;font-family:var(--fb),system-ui,sans-serif;line-height:1.4}
+.hero>.iltag{left:auto;right:18px;bottom:18px;z-index:3}
+.gal button,.ph,.side,.banda,figure{position:relative}
+.ph .iltag{left:auto;right:12px;top:12px;bottom:auto}
+section[data-alt]{background:var(--bg2)}
+/* topo sem foto de fundo */
+.hclaro .top{color:var(--ink)}
+.hclaro .hero{color:var(--ink);background:radial-gradient(1200px 600px at 85% 10%,color-mix(in srgb,var(--acc) 26%,transparent),transparent 60%),radial-gradient(900px 500px at 0% 100%,color-mix(in srgb,var(--acc2) 20%,transparent),transparent 60%),var(--bg)}
+.hclaro .hero::after{display:none}
+.hclaro .hero .btn.g{color:var(--ink);border-color:var(--line);background:var(--card)}
+.hclaro .chip{background:var(--card);border-color:var(--line)}
+/* revista: texto ao lado de uma foto em arco */
+.L-revista .hero{min-height:auto;padding:130px 0 80px;align-items:center}
+.L-revista .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center}
+.L-revista .hero h1{font-size:clamp(42px,6.4vw,88px)}
+.side img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px var(--r) var(--r);box-shadow:var(--sh)}
+.side::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border-radius:999px 999px var(--r) var(--r);background:color-mix(in srgb,var(--acc) 18%,transparent);z-index:-1}
+.side .iltag{left:50%;transform:translateX(-50%);bottom:16px}
+@media(max-width:860px){.L-revista .hero .wrap{grid-template-columns:1fr}.side{max-width:400px;margin-left:14px}}
+.L-revista .svc{border:0;border-left:4px solid var(--acc);border-radius:6px var(--r) var(--r) 6px}
+.L-revista .ph::before{inset:-18px 18px 18px -18px;border-radius:50%}
+/* vitrine: capa centralizada e mosaico de fotos logo em seguida */
+.L-vitrine .hero{min-height:78svh;align-items:center;text-align:center}
+.L-vitrine .hero .wrap{display:flex;flex-direction:column;align-items:center}
+.L-vitrine .hero h1,.L-vitrine .hero .slogan{margin-inline:auto}
+.L-vitrine .hero .acts,.L-vitrine .hero .eyebrow{justify-content:center}
+.mos{padding:12px 0 0}
+.mos .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;height:clamp(220px,34vw,420px)}
+.mos figure{margin:0;border-radius:var(--r);overflow:hidden;background:var(--bg2)}
+.mos img{width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.mos .wrap{grid-template-columns:1fr 1fr;height:auto}.mos figure{aspect-ratio:1}.mos figure:first-child{grid-column:span 2;aspect-ratio:16/10}}
+.L-vitrine .svc{text-align:center}.L-vitrine .svc .ico{margin-inline:auto}
+/* minimal: letras grandes e uma faixa de foto */
+.L-minimal .hero{min-height:86svh;align-items:center;background:var(--bg)}
+.L-minimal .hero h1{font-size:clamp(54px,12vw,168px);max-width:12ch;letter-spacing:-.04em}
+.L-minimal .hero .big{display:none}
+.rule{display:block;width:96px;height:6px;background:var(--acc);border-radius:3px;margin:8px 0 22px}
+.banda{padding:0;height:clamp(260px,46vw,560px);overflow:hidden;opacity:1;transform:none}
+.banda img{width:100%;height:100%;object-fit:cover}
+.L-minimal .grid{grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:0 34px}
+.L-minimal .svc{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:26px 6px 26px 64px}
+.L-minimal .svc .ico{display:none}
+.L-minimal .svc .n{opacity:1;left:4px;right:auto;top:24px;font-size:28px;color:var(--acc)}
+.L-minimal .svc:hover{transform:none;box-shadow:none}
+@media(max-width:420px){.L-minimal .grid{grid-template-columns:1fr}}
+/* cartões: capa centralizada com fotos em cartões inclinados */
+.L-cartoes .hero{min-height:auto;padding:140px 0 70px;text-align:center;align-items:center}
+.L-cartoes .hero .wrap{display:flex;flex-direction:column;align-items:center}
+.L-cartoes .hero h1,.L-cartoes .hero .slogan{margin-inline:auto}
+.L-cartoes .hero .acts,.L-cartoes .hero .eyebrow{justify-content:center}
+.cards3{display:flex;justify-content:center;gap:clamp(10px,2vw,22px);margin-top:52px;width:100%}
+.cards3 figure{margin:0;width:min(30%,300px);aspect-ratio:3/4;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);background:var(--bg2);transform:rotate(-4deg)}
+.cards3 figure:nth-child(2){transform:translateY(-18px) rotate(2deg);z-index:1}
+.cards3 figure:nth-child(3){transform:rotate(5deg)}
+.cards3 img{width:100%;height:100%;object-fit:cover}
+.cards3 .iltag{font-size:10.5px;left:8px;bottom:8px}
+.L-cartoes .svc{text-align:center;padding:36px 26px}.L-cartoes .svc .ico{margin:0 auto 18px;width:68px;height:68px;border-radius:50%}
+.L-cartoes .svc .n{display:none}
 .load{min-height:100vh;display:grid;place-items:center;color:#888;font-family:system-ui}
 </style>
 </head>
@@ -212,69 +271,101 @@ const foto=(i,w)=>`${API}?d=${encodeURIComponent(id)}&f=${i}&w=${w}`;
 const stars=n=>'★★★★★'.slice(0,Math.round(n||0))+'☆☆☆☆☆'.slice(0,5-Math.round(n||0));
 const fmt=n=>String(n).replace('.',',');
 
-function tema(t){const T=TEMAS[t]||TEMAS.vitrine,[bg,bg2,card,ink,mut,line,acc,on,acc2]=T.c.split(','),r=document.documentElement.style;
+function tema(t,pal){const T=TEMAS[t]||TEMAS.vitrine,[bg,bg2,card,ink,mut,line,acc,on,acc2]=T.c.split(','),r=document.documentElement.style;
   Object.entries({'--bg':bg,'--bg2':bg2,'--card':card,'--ink':ink,'--mut':mut,'--line':line,'--acc':acc,'--on':on,'--acc2':acc2,'--fd':`"${T.fd}"`,'--fb':`"${T.fb}"`,'--fdw':T.fdw,'--tt':T.tt||'none','--ls':T.ls||'-.02em','--r':T.r||'18px','--sh':T.dark?'0 14px 40px rgba(0,0,0,.45)':'0 14px 40px rgba(20,20,40,.10)'}).forEach(([k,v])=>r.setProperty(k,v));
   const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?'+T.f.map(f=>'family='+f).join('&')+'&display=swap';document.head.appendChild(l);
-  let m=document.querySelector('meta[name=theme-color]');if(!m){m=document.createElement('meta');m.name='theme-color';document.head.appendChild(m)}m.content=bg}
+  let m=document.querySelector('meta[name=theme-color]');if(!m){m=document.createElement('meta');m.name='theme-color';document.head.appendChild(m)}m.content=bg;const al=pal>1&&(ALT[t]||[])[pal-2];if(al){r.setProperty('--acc',al[0]);r.setProperty('--acc2',al[1]);r.setProperty('--on',al[2]||'#fff')}}
 
 function zapUrl(d,msg){return d.tel&&d.tel.celular?`https://wa.me/${d.tel.digitos}?text=${encodeURIComponent(msg||d.ctaMsg)}`:''}
+const ILU=(id,w)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+// cores alternativas por tema: [destaque, destaque 2, texto sobre o destaque]
+const ALT={brasa:[['#d9480f','#ffd43b'],['#c2185b','#ffb74d']],rose:[['#b5838d','#6d6875'],['#c8553d','#2d3047']],menta:[['#2a9d8f','#264653'],['#3a86ff','#8ecae6']],
+ azul:[['#0d9488','#99f6e4'],['#7c3aed','#c4b5fd']],neon:[['#ff3d00','#ffffff','#fff'],['#00e5ff','#ffffff','#0b0c0e']],pet:[['#e76f51','#2a9d8f'],['#8e44ad','#f1c40f']],
+ oficina:[['#e63946','#ffffff','#fff'],['#38bdf8','#ffffff','#0b0c0e']],atelie:[['#9c6644','#b08968'],['#7d1935','#c9a227']],obra:[['#2563eb','#f59e0b'],['#15803d','#facc15']],
+ estudo:[['#0f766e','#f59e0b'],['#e11d48','#1e3a8a']],classico:[['#7f1d1d','#b8902a'],['#14532d','#c9a227']],vitrine:[['#2563eb','#f97316'],['#111827','#f43f5e']]};
+const LAYS=['cheio','revista','vitrine','minimal','cartoes'];
 function render(d){
-  tema(d.tema);document.title=d.nome+(d.tipo?' · '+d.tipo:'')+(d.cidade?' em '+d.cidade:'');
+  const L=LAYS.includes(d.layout)?d.layout:'cheio';
+  tema(d.tema,+d.paleta||1);document.title=d.nome+(d.tipo?' · '+d.tipo:'')+(d.cidade?' em '+d.cidade:'');
   document.querySelector('meta[name=description]').content=d.slogan+' '+(d.sub||'');
-  const nf=(d.fotos||[]).length,temFoto=nf>0,z=zapUrl(d),tel=d.tel&&d.tel.digitos?'tel:+'+d.tel.digitos:'',
+  // fotos: primeiro as do cliente, depois as do Google; as ilustrativas só completam quando faltam
+  const F=[...(d.fotosCli||[]).map(u=>({u:()=>u,h:true})),...(d.fotos||[]).map((f,i)=>({u:w=>foto(i,w),h:!f.w||f.w>=f.h,g:1}))];
+  if(!d.semIlus&&F.length<4)(d.ilusFotos||[]).forEach(([fid,h])=>F.push({u:w=>ILU(fid,w),h:!!h,il:1}));
+  const nf=F.length,temFoto=nf>0,ci=Math.max(0,F.findIndex(f=>f.h)),capa=F[ci],resto=F.filter((f,i)=>i!==ci);
+  const temIl=F.some(f=>f.il),temG=F.some(f=>f.g),tag=f=>f&&f.il?'<span class="iltag">Foto ilustrativa</span>':'';
+  const z=zapUrl(d),tel=d.tel&&d.tel.digitos?'tel:+'+d.tel.digitos:'',
     como=d.maps||(d.endereco?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(d.nome+', '+d.endereco):''),
-    ctaHref=z||tel||como||'#contato',ctaIc=z?WA:ic(tel?'phone':'pin');
-  document.body.classList.toggle('nofoto',!temFoto);
-  const hojeI=(new Date().getDay()+6)%7,hr=(d.horarios||[]).map(h=>{const i=h.indexOf(':');return [h.slice(0,i),h.slice(i+1).trim()]});
-  const hoje=hr[hojeI];
+    ctaHref=z||tel||como||'#contato',ctaIc=z?WA:ic(tel?'phone':'pin'),ctaTx=z?d.cta:tel?'Ligar agora':'Como chegar';
+  const fundo=(L==='cheio'||L==='vitrine')&&temFoto;
+  document.body.className='L-'+L+(fundo?'':' hclaro')+(temFoto?'':' nofoto');
+  const hojeI=(new Date().getDay()+6)%7,hr=(d.horarios||[]).map(h=>{const i=h.indexOf(':');return [h.slice(0,i),h.slice(i+1).trim()]}),hoje=hr[hojeI];
   const strip=[];
   if(d.nota&&d.avaliacoes)strip.push(`<div class="it">${ic('star')}<div>${fmt(d.nota)} de 5 no Google<small>${d.avaliacoes} avaliações</small></div></div>`);
   if(hoje)strip.push(`<div class="it">${ic('clock')}<div>Hoje: ${esc(hoje[1])}<small>${esc(hoje[0])}</small></div></div>`);
   (d.destaques||[]).slice(0,strip.length?2:3).forEach(x=>strip.push(`<div class="it">${ic(x.ic)}<div>${esc(x.t)}</div></div>`));
   if(d.endereco&&strip.length<4)strip.push(`<div class="it">${ic('pin')}<div>${esc(d.cidade)}<small>${esc((d.endereco.split(' - ')[1]||'').split(',')[0]||'Bahia')}</small></div></div>`);
-  const sec=[['sobre','Sobre'],['servicos',d.secao],nf>=3?['galeria','Fotos']:null,(d.depoimentos||[]).length&&!d.semDepoimentos?['avaliacoes','Avaliações']:null,['contato','Contato']].filter(Boolean);
-  const galI=[];for(let i=nf>=5?2:1;i<Math.min(nf,10);i++)galI.push(i);
+  const fig=(f,w,cls,alt)=>f?`<figure class="${cls||''}"><img src="${esc(f.u(w))}" alt="${esc(alt||d.nome)}" loading="lazy">${tag(f)}</figure>`:'';
+  // o que vai em cada parte
+  let sobreF=null,mosF=[],galF=[],bandaF=null,sideF=null,cartF=[];
+  if(L==='revista'){sideF=capa;sobreF=resto[0];galF=resto.slice(1)}
+  else if(L==='vitrine'){mosF=resto.slice(0,3);sobreF=resto[3];galF=resto.slice(4)}
+  else if(L==='minimal'){bandaF=capa;sobreF=resto[0];galF=resto.slice(1)}
+  else if(L==='cartoes'){cartF=[resto[0],capa,resto[1]].filter(Boolean);sobreF=resto[2];galF=resto.slice(3)}
+  else{sobreF=resto[0];galF=resto.slice(1)}
+  if(galF.length<3)galF=[];galF=galF.slice(0,8);
+  const temDep=(d.depoimentos||[]).length&&!d.semDepoimentos;
+  const S={};
+  S.sobre=`<section class="sobre ${sobreF?'':'semfoto'}" id="sobre"><div class="wrap"><div class="rv"><div class="eyebrow">Sobre</div><h2>${esc(d.sub||d.nome)}</h2><p class="txt">${esc(d.sobre)}</p>
+${(d.elogios||[]).length?`<div class="elog">${d.elogios.map(e=>`<span>✓ ${esc(e.replace(/^(o|a|os|as) /,''))}</span>`).join('')}</div>`:''}
+<div style="margin-top:32px"><a class="btn p" href="${esc(ctaHref)}" target="_blank" rel="noopener">${ctaIc}${esc(z?d.cta:'Fale com a gente')}</a></div></div>
+${sobreF?`<div class="ph rv"><img src="${esc(sobreF.u(900))}" alt="${esc(d.nome)}" loading="lazy">${tag(sobreF)}${d.nota&&d.avaliacoes?`<div class="badge"><b>${fmt(d.nota)}</b><div>★★★★★<small>${d.avaliacoes} avaliações</small></div></div>`:''}</div>`:''}</div></section>`;
+  S.servicos=`<section id="servicos"><div class="wrap"><div class="head rv"><div><div class="eyebrow">${esc(d.secao)}</div><h2>O que oferecemos</h2></div><p>Fale com a gente pelo WhatsApp para saber valores e disponibilidade.</p></div>
+<div class="grid">${(d.servicos||[]).map((s,i)=>`<div class="svc rv" style="transition-delay:${(i%3)*90}ms"><span class="n">${String(i+1).padStart(2,'0')}</span><div class="ico">${ic(s.ic)}</div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></div>`).join('')}</div></div></section>`;
+  S.galeria=galF.length?`<section id="galeria"><div class="wrap"><div class="head rv"><div><div class="eyebrow">Galeria</div><h2>${L==='vitrine'?'Mais fotos':'Conheça por dentro'}</h2></div></div>
+<div class="gal">${galF.map(f=>`<button class="rv" data-src="${esc(f.u(1600))}" aria-label="Ampliar foto"><img src="${esc(f.u(800))}" alt="" loading="lazy">${tag(f)}</button>`).join('')}</div></div></section>`:'';
+  S.avaliacoes=temDep?`<section class="rev" id="avaliacoes"><div class="wrap"><div class="score rv"><div class="eyebrow">Avaliações</div>${d.nota?`<b>${fmt(d.nota)}</b><div class="st">${stars(d.nota)}</div><p>${d.avaliacoes} avaliações no Google</p>`:''}</div>
+<div class="cards">${d.depoimentos.map((r,i)=>`<div class="rc rv" style="transition-delay:${i*90}ms"><div class="st">${stars(r.nota)}</div><q>${esc(r.texto)}</q><div class="au">${r.foto?`<img src="${esc(r.foto)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<div>${esc(r.nome)}<small>${esc(r.quando||'Google')}</small></div></div></div>`).join('')}</div></div></section>`:'';
+  S.mos=mosF.length?`<section class="mos"><div class="wrap">${mosF.map(f=>fig(f,1000)).join('')}</div></section>`:'';
+  S.banda=bandaF?`<section class="banda rv"><img src="${esc(bandaF.u(1800))}" alt="${esc(d.nome)}">${tag(bandaF)}</section>`:'';
+  S.strip=strip.length?`<section class="strip"><div class="wrap">${strip.join('')}</div></section>`:'';
+  const ORD={cheio:['strip','sobre','servicos','galeria','avaliacoes'],revista:['strip','servicos','sobre','galeria','avaliacoes'],vitrine:['mos','strip','servicos','avaliacoes','sobre','galeria'],
+    minimal:['banda','servicos','sobre','avaliacoes','galeria'],cartoes:['strip','servicos','avaliacoes','sobre','galeria']}[L];
+  let alt=0;const corpo=ORD.map(k=>{let h=S[k];if(!h)return '';if(['sobre','servicos','galeria','avaliacoes'].includes(k)){if(alt++%2)h=h.replace('<section ','<section data-alt="1" ')}return h}).join('\n');
+  const nomes={sobre:'Sobre',servicos:d.secao,galeria:'Fotos',avaliacoes:'Avaliações'};
+  const sec=[...ORD.filter(k=>nomes[k]&&S[k]).map(k=>[k,nomes[k]]),['contato','Contato']];
   const autores=[...new Map((d.fotos||[]).filter(f=>f.autor).map(f=>[f.autor,f.autorUri])).entries()].slice(0,6);
+  const cred=[temG?'Fotos: Google Maps'+(autores.length?' · '+autores.map(([n,u])=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`:esc(n)).join(', '):''):'',temIl?'Fotos ilustrativas: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>':''].filter(Boolean).join(' · ');
+  const acts=`<div class="acts rv"><a class="btn p" href="${esc(ctaHref)}" target="_blank" rel="noopener">${ctaIc}${esc(ctaTx)}</a>${como?`<a class="btn g" href="${esc(como)}" target="_blank" rel="noopener">${ic('pin')}Como chegar</a>`:''}</div>`;
+  const chip=d.nota&&d.avaliacoes>=5?`<div class="chip rv"><span class="st">★★★★★</span>${fmt(d.nota)} · ${d.avaliacoes} avaliações no Google</div>`:'';
+  const txt=`<div class="eyebrow rv"><i></i>${esc([d.tipo,d.cidade].filter(Boolean).join(' · '))}</div><h1 class="rv">${esc(d.nome)}</h1>${L==='minimal'?'<span class="rule rv"></span>':''}<p class="slogan rv">${esc(d.slogan)}</p>${acts}${chip}`;
+  const hero=L==='revista'?`<section class="hero"><div class="wrap"><div>${txt}</div>${sideF?`<div class="side rv"><img src="${esc(sideF.u(1100))}" alt="${esc(d.nome)}">${tag(sideF)}</div>`:''}</div></section>`
+    :L==='cartoes'?`<section class="hero"><div class="wrap">${txt}${cartF.length?`<div class="cards3">${cartF.map(f=>fig(f,700)).join('')}</div>`:''}</div></section>`
+    :L==='minimal'?`<section class="hero"><div class="wrap">${txt}</div></section>`
+    :`<section class="hero">${fundo?`<div class="bgimg" style="background-image:url('${esc(capa.u(1600))}')"></div>${tag(capa)}`:ic(d.icone||'star','ic big')}<div class="wrap">${txt}</div>${L==='cheio'?'<div class="scroll" aria-hidden="true"></div>':''}</section>`;
   document.getElementById('app').outerHTML=`
 <header class="top" id="top"><div class="wrap"><a class="logo" href="#">${esc(d.nome)}</a>
 <nav>${sec.map(([k,t])=>`<a href="#${k}">${esc(t)}</a>`).join('')}</nav>
 <a class="btn p" href="${esc(ctaHref)}" ${z||como===ctaHref?'target="_blank" rel="noopener"':''}>${ctaIc}<span>${esc(z?d.cta:tel?'Ligar':'Como chegar')}</span></a></div></header>
-<section class="hero">${temFoto?`<div class="bgimg" style="background-image:url('${foto(0,1600)}')"></div>`:ic(d.icone||'star','ic big')}
-<div class="wrap"><div class="eyebrow rv"><i></i>${esc([d.tipo,d.cidade].filter(Boolean).join(' · '))}</div>
-<h1 class="rv">${esc(d.nome)}</h1><p class="slogan rv">${esc(d.slogan)}</p>
-<div class="acts rv"><a class="btn p" href="${esc(ctaHref)}" target="_blank" rel="noopener">${ctaIc}${esc(z?d.cta:tel?'Ligar agora':'Como chegar')}</a>${como?`<a class="btn g" href="${esc(como)}" target="_blank" rel="noopener">${ic('pin')}Como chegar</a>`:''}</div>
-${d.nota&&d.avaliacoes>=5?`<div class="chip rv"><span class="st">★★★★★</span>${fmt(d.nota)} · ${d.avaliacoes} avaliações no Google</div>`:''}</div>
-<div class="scroll" aria-hidden="true"></div></section>
-${strip.length?`<section class="strip"><div class="wrap">${strip.join('')}</div></section>`:''}
-<section class="sobre ${nf>=2?'':'semfoto'}" id="sobre"><div class="wrap"><div class="rv"><div class="eyebrow">Sobre</div><h2>${esc(d.sub||d.nome)}</h2><p class="txt">${esc(d.sobre)}</p>
-${(d.elogios||[]).length?`<div class="elog">${d.elogios.map(e=>`<span>✓ ${esc(e.replace(/^(o|a|os|as) /,''))}</span>`).join('')}</div>`:''}
-<div style="margin-top:32px"><a class="btn p" href="${esc(ctaHref)}" target="_blank" rel="noopener">${ctaIc}${esc(z?d.cta:'Fale com a gente')}</a></div></div>
-${nf>=2?`<div class="ph rv"><img src="${foto(1,900)}" alt="${esc(d.nome)}" loading="lazy">${d.nota&&d.avaliacoes?`<div class="badge"><b>${fmt(d.nota)}</b><div>★★★★★<small>${d.avaliacoes} avaliações</small></div></div>`:''}</div>`:''}</div></section>
-<section class="alt" id="servicos"><div class="wrap"><div class="head rv"><div><div class="eyebrow">${esc(d.secao)}</div><h2>O que oferecemos</h2></div><p>Fale com a gente pelo WhatsApp para saber valores e disponibilidade.</p></div>
-<div class="grid">${(d.servicos||[]).map((s,i)=>`<div class="svc rv" style="transition-delay:${(i%3)*90}ms"><span class="n">${String(i+1).padStart(2,'0')}</span><div class="ico">${ic(s.ic)}</div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></div>`).join('')}</div></div></section>
-${nf>=3?`<section id="galeria"><div class="wrap"><div class="head rv"><div><div class="eyebrow">Galeria</div><h2>Conheça por dentro</h2></div></div>
-<div class="gal">${galI.map(i=>`<button class="rv" data-i="${i}" aria-label="Ampliar foto"><img src="${foto(i,800)}" alt="" loading="lazy"></button>`).join('')}</div>
-<p class="cred">Fotos: Google Maps${autores.length?' · '+autores.map(([n,u])=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`:esc(n)).join(', '):''}</p></div></section>`:''}
-${(d.depoimentos||[]).length&&!d.semDepoimentos?`<section class="alt rev" id="avaliacoes"><div class="wrap"><div class="score rv"><div class="eyebrow">Avaliações</div>${d.nota?`<b>${fmt(d.nota)}</b><div class="st">${stars(d.nota)}</div><p>${d.avaliacoes} avaliações no Google</p>`:'<h2>O que dizem</h2>'}</div>
-<div class="cards">${d.depoimentos.map((r,i)=>`<div class="rc rv" style="transition-delay:${i*90}ms"><div class="st">${stars(r.nota)}</div><q>${esc(r.texto)}</q><div class="au">${r.foto?`<img src="${esc(r.foto)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<div>${esc(r.nome)}<small>${esc(r.quando)} · Google</small></div></div></div>`).join('')}</div></div></section>`:''}
+${hero}
+${corpo}
 <section class="ct" id="contato"><div class="wrap"><div class="box rv"><div class="eyebrow">Contato</div><h2 style="font-size:clamp(30px,4vw,42px)">Venha nos visitar</h2>
 ${hr.length?`<ul class="hr">${hr.map(([dia,h],i)=>`<li class="${i===hojeI?'hj':''}"><span>${esc(dia.charAt(0).toUpperCase()+dia.slice(1))}</span><span>${esc(h)}</span></li>`).join('')}</ul>`:''}
 <div class="inf">${d.endereco?`<div>${ic('pin')}<span>${esc(d.endereco.replace(/, Brasil$/,''))}</span></div>`:''}${d.tel?`<div>${ic('phone')}<span>${esc(d.tel.exibe)}</span></div>`:''}</div>
 <div class="acts">${z?`<a class="btn p" href="${esc(z)}" target="_blank" rel="noopener">${WA}WhatsApp</a>`:''}${tel?`<a class="btn o" href="${esc(tel)}">${ic('phone')}Ligar</a>`:''}${como?`<a class="btn o" href="${esc(como)}" target="_blank" rel="noopener">${ic('pin')}Como chegar</a>`:''}</div></div>
 ${d.endereco||d.local?`<div class="map rv"><iframe loading="lazy" title="Mapa" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${encodeURIComponent(d.local?d.local.lat+','+d.local.lng:d.nome+', '+d.endereco)}&z=16&output=embed"></iframe></div>`:''}</div></section>
 <section class="fim"><div class="wrap"><div class="in rv"><h2>${esc(z?'Pronto para começar? Fale com a gente agora.':'Estamos esperando a sua visita.')}</h2><a class="btn" href="${esc(ctaHref)}" target="_blank" rel="noopener">${ctaIc}${esc(z?d.cta:tel?'Ligar agora':'Como chegar')}</a></div></div></section>
-<footer><div class="wrap"><div><span class="logo">${esc(d.nome)}</span>${esc(d.endereco.replace(/, Brasil$/,''))}</div><div>Avaliações e fotos: Google · © ${new Date().getFullYear()} ${esc(d.nome)}</div></div></footer>
+<footer><div class="wrap"><div><span class="logo">${esc(d.nome)}</span>${esc((d.endereco||'').replace(/, Brasil$/,''))}</div><div>${cred?cred+' · ':''}© ${new Date().getFullYear()} ${esc(d.nome)}</div></div></footer>
 ${z?`<a class="zap" href="${esc(z)}" target="_blank" rel="noopener" aria-label="WhatsApp">${WA}</a>`:''}
 ${d.prev&&d.prev.zap?`<a class="prev" href="https://wa.me/${esc(d.prev.zap)}?text=${encodeURIComponent('Olá, Wendel! Vi a prévia do site da '+d.nome+' e quero conversar.')}" target="_blank" rel="noopener"><i></i><span class="l">Prévia criada por Wendel · Gostou? Fale comigo</span><span class="c">Prévia · Wendel</span></a>`:'<span class="prev"><i></i>Prévia de site</span>'}
 <div class="lb" id="lb"><button aria-label="Fechar">×</button><img alt=""></div>`;
   // efeitos
-  const top=document.getElementById('top'),onS=()=>top.classList.toggle('solid',scrollY>40||!temFoto);onS();addEventListener('scroll',onS,{passive:true});
+  const top=document.getElementById('top'),onS=()=>top.classList.toggle('solid',scrollY>40||!fundo);onS();addEventListener('scroll',onS,{passive:true});
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px'});
   document.querySelectorAll('.rv').forEach((el,i)=>{if(el.closest('.hero'))el.style.transitionDelay=(i*120)+'ms';io.observe(el)});
-  const lb=document.getElementById('lb');document.querySelectorAll('.gal button').forEach(b=>b.onclick=()=>{lb.querySelector('img').src=foto(b.dataset.i,1600);lb.classList.add('on')});
+  const lb=document.getElementById('lb');document.querySelectorAll('.gal button').forEach(b=>b.onclick=()=>{lb.querySelector('img').src=b.dataset.src;lb.classList.add('on')});
   lb.onclick=e=>{if(e.target.tagName!=='IMG')lb.classList.remove('on')};
-  document.querySelectorAll('img').forEach(im=>im.addEventListener('error',()=>{const p=im.closest('.gal button,.ph');if(p)p.style.display='none'}));
-  const bg=document.querySelector('.bgimg');if(bg){const t=new Image();t.onerror=()=>{document.body.classList.add('nofoto');bg.remove()};t.src=foto(0,1600)}
+  document.querySelectorAll('img').forEach(im=>im.addEventListener('error',()=>{const p=im.closest('.gal button,.ph,figure,.side,.banda');if(p)p.style.display='none'}));
+  const bg=document.querySelector('.bgimg');if(bg){const t=new Image();t.onerror=()=>{document.body.classList.add('hclaro');bg.remove();onS()};t.src=capa.u(1600)}
 }
 if(!id||!/^[a-z0-9-]{4,60}$/.test(id)){document.title='Sites';document.getElementById('app').textContent='Nada por aqui.'}
 else fetch(API+'?d='+encodeURIComponent(id)).then(r=>r.ok?r.json():Promise.reject()).then(render).catch(()=>{document.title='Página não encontrada';document.getElementById('app').textContent='Página não encontrada.'});
